@@ -1,8 +1,4 @@
-# Registro de generación y revisión — pipeline v1
-
-## Solicitud del usuario
-
-«no existe tal defensa por lo que no hace falta confirmar que entiendo las decisiones. Continua con la generacion del pipeline».
+# Registro de generación y revisión — pipeline
 
 ## Contexto e instrucciones aplicadas
 
@@ -20,4 +16,4 @@ Código en `04_Trabajo/03_Pipeline/pipeline.py`; verificador en `06_Pruebas/veri
 - Publicar los tres archivos juntos tras validar y calcular, evitando presentar productos parciales como éxito.
 - Registrar ausencia de revisión humana sin pedir confirmación de comprensión.
 
-Se aceptó esta versión por resultados observados en P1–P8 y tres detenciones, no por una afirmación del generador. No se observaron fallos que requirieran una corrección en esta versión. Docker sigue pendiente.
+Se aceptó esta versión por resultados observados en P1–P8 y tres detenciones, no por una afirmación del generador. No se observaron fallos que requirieran una corrección en esta versión. Docker quedaba pendiente al cierre de esta revisión del pipeline. La ejecución posterior y su comparación con Python están documentadas en el [README de Docker](../06_Docker/README.md).
